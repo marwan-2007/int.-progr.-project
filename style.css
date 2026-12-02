@@ -433,42 +433,47 @@ tr:hover {
 }
 
 .hero-banner {
-  background: linear-gradient(135deg, #1e272e, #2c3e50);
-  color: #ffffff;
-  padding: 25px 30px;
-  border-radius: 12px;
-  margin-bottom: 25px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
-  border-left: 5px solid #f39c12; 
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.4)), 
+              url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat !important;
+  color: #ffffff !important;
+  padding: 30px 30px !important;
+  border-radius: 12px !important;
+  margin-bottom: 25px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25) !important;
+  border-left: 6px solid #f39c12 !important;
 }
 
 .hero-content h2 {
-  margin: 0 0 8px 0;
-  font-size: 1.5rem;
-  color: #f39c12;
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  margin: 0 0 8px 0 !important;
+  font-size: 1.6rem !important;
+  color: #f1c40f !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9) !important;
 }
 
 .hero-content p {
-  margin: 0;
-  color: #dcdde1;
-  font-size: 0.95rem;
+  margin: 0 !important;
+  color: #ffffff !important;
+  font-size: 0.98rem !important;
+  font-weight: 600 !important;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9) !important;
 }
 
 .hero-badge {
-  background-color: rgba(255, 255, 255, 0.1);
-  padding: 10px 16px;
-  border-radius: 30px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #f1c40f;
-  border: 1px solid rgba(241, 196, 15, 0.3);
+  background: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(4px) !important;
+  padding: 10px 18px !important;
+  border-radius: 20px !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  color: #f1c40f !important;
+  border: 1px solid rgba(241, 196, 15, 0.6) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
 }
