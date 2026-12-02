@@ -477,3 +477,76 @@ tr:hover {
   align-items: center !important;
   gap: 8px !important;
 }
+
+.recommendations-section {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 2px dashed #e2e8f0;
+}
+
+.section-title {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title i {
+  color: #e74c3c; /* لون النار الأحمر للأفلام الرائجة */
+}
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.rec-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 18px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rec-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.rec-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #e74c3c;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 12px;
+}
+
+.rec-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  color: #1e293b;
+  padding-right: 75px; /* مساحة لعدم التداخل مع الشارة */
+}
+
+.rec-genre {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+  margin: 0 0 10px 0;
+  font-weight: 500;
+}
+
+.rec-desc {
+  font-size: 0.88rem;
+  color: #475569;
+  line-height: 1.4;
+  margin: 0;
+}
