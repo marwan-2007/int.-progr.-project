@@ -218,6 +218,21 @@ document.addEventListener("DOMContentLoaded", function () {
             genreFilter.addEventListener("change", filterMovies);
         }
 
+        const randomMovieBtn = document.getElementById("randomMovieBtn");
+        if (randomMovieBtn) {
+            randomMovieBtn.addEventListener("click", function () {
+        if (!movies || movies.length === 0) {
+            alert("No movies available in your archive!");
+        return;
+        }
+      
+        const randomIndex = Math.floor(Math.random() * movies.length);
+        const randomMovie = movies[randomIndex];
+      
+        window.location.href = "detail.html?id=" + randomMovie.id;
+        });
+        }
+
         // Initial render on page load
         renderMovieCards(movies);
     }
