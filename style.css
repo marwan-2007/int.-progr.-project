@@ -407,3 +407,68 @@ tr:hover {
 .random-btn:hover {
   background-color: #7d3c98;
 }
+
+.movie-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+
+.movie-card .btn, 
+.movie-card button,
+.movie-card a {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.movie-card:hover .btn,
+.movie-card:hover button {
+  background-color: #f39c12;
+  color: #ffffff;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #1e272e, #2c3e50);
+  color: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-left: 5px solid #f39c12; 
+}
+
+.hero-content h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.5rem;
+  color: #f39c12;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-content p {
+  margin: 0;
+  color: #dcdde1;
+  font-size: 0.95rem;
+}
+
+.hero-badge {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px 16px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f1c40f;
+  border: 1px solid rgba(241, 196, 15, 0.3);
+}
