@@ -447,7 +447,7 @@ tr:hover {
 }
 
 .hero-content h2 {
-  margin: 0 0 8px 0 !important;
+  margin: 0 0 8px -12px !important;
   font-size: 1.6rem !important;
   color: #f1c40f !important;
   display: flex !important;
