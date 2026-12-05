@@ -4,11 +4,11 @@
 const MOVIES_STORAGE_KEY = "watchLogMovies";
 const SELECTED_MOVIE_KEY = "selectedMovieId";
 
-// Retrieves the movies array from localStorage or seeds initial sample data
+// Get saved movies from localStorage or load default movies on first visit
 function getMovies() {
     const storedData = localStorage.getItem(MOVIES_STORAGE_KEY);
 
-    // Seed sample movies only on the very first visit (when key is null)
+    // Seed initial movies only when localStorage has no saved data yet
     if (storedData === null) {
         const initialMovies = [
             {
@@ -37,6 +37,69 @@ function getMovies() {
                 rating: 9,
                 watchDate: "2026-11-02",
                 notes: "Emotional story combined with remarkable space visuals and musical score."
+            },
+            {
+                id: 1700000000004,
+                title: "The Shawshank Redemption",
+                genre: "Drama",
+                releaseYear: 1994,
+                rating: 10,
+                watchDate: "2026-11-05",
+                notes: "Deeply moving story about hope, friendship, and patience over decades."
+            },
+            {
+                id: 1700000000005,
+                title: "Parasite",
+                genre: "Drama",
+                releaseYear: 2019,
+                rating: 9,
+                watchDate: "2026-11-08",
+                notes: "Sharp social satire with unpredictable twists and tight direction."
+            },
+            {
+                id: 1700000000006,
+                title: "The Batman",
+                genre: "Action",
+                releaseYear: 2022,
+                rating: 8,
+                watchDate: "2026-11-12",
+                notes: "Dark detective tone, moody cinematography, and heavy rain atmosphere."
+            },
+            {
+                id: 1700000000007,
+                title: "Dune: Part Two",
+                genre: "Sci-Fi",
+                releaseYear: 2024,
+                rating: 9,
+                watchDate: "2026-11-16",
+                notes: "Massive desert scale, strong sound design, and high-stakes action."
+            },
+            {
+                id: 1700000000008,
+                title: "The Grand Budapest Hotel",
+                genre: "Comedy",
+                releaseYear: 2014,
+                rating: 8,
+                watchDate: "2026-11-19",
+                notes: "Playful symmetry, colorful frames, and witty fast-paced humor."
+            },
+            {
+                id: 1700000000009,
+                title: "Get Out",
+                genre: "Horror",
+                releaseYear: 2017,
+                rating: 9,
+                watchDate: "2026-11-24",
+                notes: "Constant tension, smart foreshadowing, and unsettling suspense."
+            },
+            {
+                id: 1700000000010,
+                title: "Whiplash",
+                genre: "Drama",
+                releaseYear: 2014,
+                rating: 10,
+                watchDate: "2026-11-29",
+                notes: "Relentless energy, intense drumming scenes, and sharp dialogue."
             }
         ];
         saveMovies(initialMovies);

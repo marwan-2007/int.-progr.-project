@@ -1,3 +1,10 @@
+/* Prevent horizontal overflow when zooming in or viewing on narrow screens */
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 /* Global Reset & Layout Structure */
 * {
     box-sizing: border-box;
@@ -148,16 +155,19 @@ footer {
 }
 
 /* --------------------------- Form Page & Validation Styles --------------------------------- */
-.form-group {
-    margin-bottom: 18px;
-    flex: 1;
-}
-
-/* Places two form fields side-by-side on wider screens */
+/* Allow flex items to shrink properly and wrap when zoomed in */
 .form-row {
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
 }
+
+.form-group {
+    margin-bottom: 18px;
+    flex: 1 1 220px; /* Shrinks cleanly and wraps to a new line when zoomed in */
+    min-width: 0;
+}
+
 
 label {
     display: block;
@@ -166,18 +176,22 @@ label {
     color: #2c3e50;
 }
 
+/* Keep inputs, selects, textareas, and date pickers strictly inside their container */
 input[type="text"],
 input[type="number"],
 input[type="date"],
 select,
 textarea {
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
     padding: 10px 12px;
     border: 1px solid #ced4da;
     border-radius: 6px;
     font-family: inherit;
     font-size: 15px;
 }
+
 
 input:focus,
 select:focus,
@@ -376,7 +390,8 @@ tr:hover {
 }
 
 /* Mobile Responsiveness */
-@media (max-width: 600px) {
+/* Stack form controls and action buttons cleanly on smaller or zoomed viewports */
+@media (max-width: 768px) {
     .controls-bar,
     .form-row,
     .form-actions,
@@ -388,6 +403,7 @@ tr:hover {
         grid-template-columns: 1fr;
     }
 }
+
 
 .random-btn {
   background-color: #8e44ad;
