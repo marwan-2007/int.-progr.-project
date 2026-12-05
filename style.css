@@ -78,7 +78,7 @@ main {
     background: #ffffff;
     padding: 30px;
     border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* OFFSET-X ==>> 0 , OFFSET-Y ==>> 4PX */
     max-width: 900px;
     width: 100%;
     margin: 0 auto auto auto; /* Centers main container and pushes footer down */
