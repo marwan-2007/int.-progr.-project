@@ -16,10 +16,10 @@
     <!-- Page Header with active navigation link -->
     <header>
         <nav>
-            <a href="index.html"><i class="fas fa-film"></i> Movie Archive</a>
-            <a href="detail.html"><i class="fas fa-info-circle"></i> Movie Details</a>
-            <a href="form.html"><i class="fas fa-plus-circle"></i> Add Movie</a>
-            <a href="table.html" class="active"><i class="fas fa-chart-bar"></i> Statistics</a>
+            <a href="index.html"><i class="fas fa-film"></i> Movie Archive</a> <!-- fas ==>> Font Awesome Solid -->
+            <a href="detail.html"><i class="fas fa-info-circle"></i> Movie Details</a> <!-- fas ==>> Font Awesome Solid -->
+            <a href="form.html"><i class="fas fa-plus-circle"></i> Add Movie</a> <!-- fas ==>> Font Awesome Solid -->
+            <a href="table.html" class="active"><i class="fas fa-chart-bar"></i> Statistics</a> <!-- fas ==>> Font Awesome Solid -->
         </nav>
         <h1>Watching Statistics</h1>
     </header>
@@ -27,35 +27,37 @@
     <main>
         <!-- Summary cards grid ready for dynamic JS calculations -->
         <section class="stats-grid" id="stats-summary">
+
             <div class="stat-box">
-             <div class="stat-icon">
-                <i class="fas fa-video"></i>
-             </div>
-            <div class="stat-info">
-                <h3>Total Movies</h3>
-                <p id="totalMovies">0</p>
+                <div class="stat-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <div class="stat-info">
+                    <h3>Total Movies</h3>
+                    <p id="totalMovies">0</p>
+                </div>
             </div>
-        </div>
 
             <div class="stat-box">
                 <div class="stat-icon">
                     <i class="fas fa-star"></i>
                 </div>
-            <div class="stat-info">
-                <h3>Average Rating</h3>
-                <p><span id="averageRating">0.0</span> / 10</p>
+                <div class="stat-info">
+                    <h3>Average Rating</h3>
+                    <p><span id="averageRating">0.0</span> / 10</p>
+                </div>
             </div>
-        </div>
 
             <div class="stat-box">
                 <div class="stat-icon">
                     <i class="fas fa-masks-theater"></i>
                 </div>
-            <div class="stat-info">
-                <h3>Favorite Genre</h3>
-                <p id="topGenre">-</p>
+                <div class="stat-info">
+                    <h3>Favorite Genre</h3>
+                    <p id="topGenre">-</p>
                 </div>
             </div>
+
         </section>
 
         <!-- Responsive wrapper to prevent horizontal overflow on small screens -->

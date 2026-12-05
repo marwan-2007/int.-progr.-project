@@ -12,7 +12,7 @@ body {
     line-height: 1.6;
     display: flex;
     flex-direction: column;
-    min-height: 100vh; /* Keeps the footer anchored at the bottom of the viewport */
+    min-height: 100vh; /* Keeps the footer anchored at the bottom of the viewport height */
     padding: 20px;
 }
 
@@ -28,7 +28,7 @@ body {
     padding: 30px 15px;
 }
 
-/* Header & Navigation Bar */
+/* ------------------------------- Header & Navigation Bar ----------------------------- */
 header {
     max-width: 900px;
     width: 100%;
@@ -73,12 +73,12 @@ h1 {
     font-size: 28px;
 }
 
-/* Main Container & Footer */
+/* ------------------------------ Main Container & Footer ---------------------------- */
 main {
     background: #ffffff;
     padding: 30px;
     border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* OFFSET-X ==>> 0 , OFFSET-Y ==>> 4PX */
     max-width: 900px;
     width: 100%;
     margin: 0 auto auto auto; /* Centers main container and pushes footer down */
@@ -92,7 +92,7 @@ footer {
     font-size: 14px;
 }
 
-/* Archive Page: Search, Filter & Movie Grid */
+/* ------------------------------ Archive Page: Search, Filter & Movie Grid --------------------------------- */
 .controls-bar {
     display: flex;
     gap: 15px;
@@ -147,7 +147,7 @@ footer {
     color: #1e272e;
 }
 
-/* Form Page & Validation Styles */
+/* --------------------------- Form Page & Validation Styles --------------------------------- */
 .form-group {
     margin-bottom: 18px;
     flex: 1;
@@ -201,7 +201,7 @@ textarea:focus {
     margin-top: 10px;
 }
 
-/* Reusable Buttons */
+/* -------------------- Reusable Buttons -------------------- */
 .btn-primary,
 .btn-secondary,
 .btn-danger {
@@ -245,7 +245,7 @@ textarea:focus {
     background-color: #c0392b;
 }
 
-/* Detail Page Styling */
+/* ----------------------------- Detail Page Styling ------------------------------------------ */
 .detail-card h2 {
     color: #1e272e;
     margin-bottom: 15px;
@@ -289,7 +289,7 @@ textarea:focus {
     border-top: 1px solid #eee;
 }
 
-/* Table & Statistics Page Styling */
+/* -------------------------- Table & Statistics Page Styling -------------------------------- */
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -447,7 +447,7 @@ tr:hover {
 }
 
 .hero-content h2 {
-  margin: 0 0 8px 0 !important;
+  margin: 0 0 8px -12px !important;
   font-size: 1.6rem !important;
   color: #f1c40f !important;
   display: flex !important;
