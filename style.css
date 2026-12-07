@@ -7,7 +7,7 @@ body {
 
 /* Global Reset & Layout Structure */
 * {
-    box-sizing: border-box;
+    box-sizing: border-box; /* involved padding and porders */
     margin: 0;
     padding: 0;
 }
@@ -19,7 +19,7 @@ body {
     line-height: 1.6;
     display: flex;
     flex-direction: column;
-    min-height: 100vh; /* Keeps the footer anchored at the bottom of the viewport height */
+    min-height: 100vh; /* min height for body, Keeps the footer anchored at the bottom of the viewport height */
     padding: 20px;
 }
 
@@ -32,14 +32,15 @@ body {
     text-align: center;
     color: #7f8c8d;
     font-style: italic;
-    padding: 30px 15px;
+    padding: 30px 15px; /* inside , up-down , right-left */
 }
 
+/* Header container, flex navigation bar, nav links, active state, and h1 heading */
 /* ------------------------------- Header & Navigation Bar ----------------------------- */
 header {
     max-width: 900px;
     width: 100%;
-    margin: 0 auto 20px auto;
+    margin: 0 auto 20px auto; /* up - right - down - left */
 }
 
 nav {
@@ -47,20 +48,20 @@ nav {
     padding: 15px 20px;
     border-radius: 8px;
     display: flex;
-    justify-content: center;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-bottom: 20px;
+    justify-content: center; /* text-align center inside the nav */
+    gap: 15px; /* between each object in the nav */
+    flex-wrap: wrap; /* if the width doesnt enough; the objects move to another column*/
+    margin-bottom: 20px; /* outside space - bottom */
 }
 
-nav a {
+nav a { /* all <a> links inside <nav> */
     color: #d2dae2;
-    text-decoration: none;
+    text-decoration: none; /* clear the standart bottom line */
     font-size: 16px;
     font-weight: 600;
     padding: 8px 14px;
     border-radius: 5px;
-    transition: background-color 0.3s, color 0.3s;
+    transition: background-color 0.3s, color 0.3s; /* transition between abjects in 0.3 seconds */
 }
 
 nav a:hover {
