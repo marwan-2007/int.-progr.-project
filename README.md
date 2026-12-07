@@ -3,7 +3,7 @@
 
 ### Group Members
 - **Full Name:** MOHAMED MARVAN BAKI | **Student ID:** 2025555324
-- **Full Name:** ZAKARİA ALZAMO | **Student ID:** 2025555322
+- **Full Name:** ZAKARIA ALZAMO | **Student ID:** 2025555322
 
 ### Project Overview
 A front-end web application built with HTML, CSS, and JavaScript to log, browse, inspect, and analyze watched movies.
