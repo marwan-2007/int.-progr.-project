@@ -213,9 +213,9 @@ textarea:focus { /* when cursor around the input box */
 }
 
 /* -------------------- Reusable Buttons -------------------- */
-.btn-primary,
-.btn-secondary,
-.btn-danger {
+.btn-primary, /* save */
+.btn-secondary, /* back */
+.btn-danger { /* delete */
     padding: 11px 20px;
     border: none;
     border-radius: 6px;
