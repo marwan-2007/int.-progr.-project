@@ -440,7 +440,7 @@ tr:hover {
 .movie-card .btn, 
 .movie-card button,
 .movie-card a {
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  transition: background-color 0.3s ease, color 0.2s ease;
 }
 
 .movie-card .btn:hover,
