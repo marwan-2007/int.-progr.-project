@@ -150,11 +150,6 @@ footer {
     font-size: 14px;
 }
 
-.view-btn:hover {
-    background-color: #f39c12;
-    color: #1e272e;
-}
-
 /* --------------------------- Form Page & Validation Styles --------------------------------- */
 /* Allow flex items to shrink properly and wrap when zoomed in */
 .form-row {
