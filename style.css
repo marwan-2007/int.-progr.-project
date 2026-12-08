@@ -161,6 +161,7 @@ footer {
 .form-group {
     margin-bottom: 18px;
     flex: 1 1 22px; /* Shrinks cleanly and wraps to a new line when zoomed in */
+    /* GROW - SHRINK - BASIS */
     min-width: 0;
 }
 
